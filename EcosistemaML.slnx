@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Musa.ML/Musa.ML.csproj" />
+    <Project Path="src/Musa.ML.Curso/Musa.ML.Curso.csproj" />
+    <Project Path="src/Musa.ML.Api/Musa.ML.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Musa.ML.Tests/Musa.ML.Tests.csproj" />
+  </Folder>
+</Solution>
